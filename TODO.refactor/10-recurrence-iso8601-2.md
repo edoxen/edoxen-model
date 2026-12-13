@@ -8,7 +8,7 @@ Recurrence must be QUERYABLE — not a free-form ISO 8601-2 string.
 A structured `Recurrence` class that mirrors ISO 8601-2 §13
 syntactically, with `to_iso8601_2` / `from_iso8601_2` round-trip
 methods on the gem side (NOT hand-rolled `to_h` — a structural
-adapter, declared via lutaml-model mapping).
+adapter, declared via lutaml mapping).
 
 ## Files to create
 
