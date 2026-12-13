@@ -2,7 +2,7 @@
 
 ## Why
 
-Mirror the LutaML model in Ruby. Every LutaML class becomes a Ruby class using `lutaml-model`.
+Mirror the LutaML model in Ruby. Every LutaML class becomes a Ruby class using `lutaml`.
 
 ## Files to create
 
@@ -26,7 +26,7 @@ Mirror of TODOs 01-10 in `lib/edoxen/`:
 - `resolution_date.rb` → `decision_date.rb`
 - `resolution_relation.rb` → `decision_relation.rb`
 
-## Pattern (lutaml-model)
+## Pattern (lutaml)
 
 ```ruby
 module Edoxen
@@ -50,5 +50,5 @@ end
 
 - All new LutaML entities have Ruby class counterparts
 - All renamed entities have Ruby class rename (no Resolution class left)
-- All classes use lutaml-model (no hand-rolled to_h/from_h)
+- All classes use lutaml (no hand-rolled to_h/from_h)
 - All classes registered for autoload in lib/edoxen.rb (TODO 21)

@@ -9,7 +9,7 @@ Mirror LutaML enums in Ruby. `Edoxen::Enums` module holds all enums; existing pa
 - `lib/edoxen/enums.rb` (extend existing)
 - New enums: VenueKind, VirtualFeature, Visibility, AttendanceRole, AttendanceResponse, ComponentKind, DecisionKind (renamed), DecisionStatus, MotionStatus, VotingStatus, VotingMethod, VotingOutcome, TopicStatus, OfficerRole, RecurrenceFreq
 
-## Pattern (lutaml-model)
+## Pattern (lutaml)
 
 ```ruby
 module Edoxen

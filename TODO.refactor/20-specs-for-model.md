@@ -21,7 +21,7 @@ LutaML model will drift.
 
 - Create `edoxen-model/spec/` directory
 - Add a spec that verifies every `.lutaml` file in `models/` parses
-  correctly via lutaml-model
+  correctly via lutaml
 - Add a spec that verifies every enum file has unique values
 - Add a spec that verifies every entity has an `extensions` slot
   (where applicable)
@@ -36,7 +36,7 @@ RSpec.describe "extension slot presence" do
   Dir.glob("models/*.lutaml").each do |path|
     name = File.basename(path, ".lutaml")
     it "#{name} has extensions: MeetingExtension[0..*] slot" do
-      # ... lutaml-model autoloading + reflection
+      # ... lutaml autoloading + reflection
     end
   end
 end

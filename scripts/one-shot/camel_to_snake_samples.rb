@@ -1,6 +1,6 @@
 #!/usr/bin/env ruby
 # One-shot: convert camelCase keys in sample YAMLs to snake_case so
-# they match the gem's actual wire names (lutaml-model default).
+# they match the gem's actual wire names (lutaml default).
 #
 # Per the model: LutaML files use camelCase; wire format is snake_case.
 # This script keeps samples consistent with the wire format.

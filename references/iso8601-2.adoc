@@ -78,7 +78,7 @@ uses ISO 8601-2 §13 instead because:
 
 The `Recurrence` class is structured (each BYxxx part is its own
 field) so it's queryable. The gem provides a `to_iso8601_2` /
-`from_iso8601_2` round-trip adapter (declared via lutaml-model
+`from_iso8601_2` round-trip adapter (declared via lutaml
 mapping, not hand-rolled `to_h`).
 
 

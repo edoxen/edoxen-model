@@ -60,7 +60,7 @@ class Voting {
 (snake_case from `votingMethod`), and the wire form is `voting_method`.
 The rename is real on the gem side; only the lutaml missed it.
 
-**Why it matters.** `lutaml-model` (and any future code generator or
+**Why it matters.** `lutaml` (and any future code generator or
 doc generator fed by these files) will emit `method:` — which shadows
 Ruby's `Object#method` and breaks the gem's voting.rb. The rename
 exists *because* of that conflict; leaving the lutaml on the old name

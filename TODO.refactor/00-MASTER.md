@@ -48,7 +48,7 @@ extensions** (per user feedback 2026-07-02/03):
 - **NEVER** use doubles in specs — use real model instances or
   lightweight Structs
 - **NEVER** hand-roll `to_h` / `from_h` / `to_json` / `from_json`
-  on model classes — use lutaml-model declarations + mappings
+  on model classes — use lutaml declarations + mappings
 
 ### LutaML model files
 
