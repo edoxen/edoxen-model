@@ -3,15 +3,17 @@
 == Purpose
 
 Edoxen is a *generic, semantically clear information model for
-meetings, agendas, and the decisions they produce*. It provides
-a common framework that allows interoperability between
-standards bodies, parliaments, conferences, corporate boards,
-technical communities, and any other organization that runs
-formal meetings with published records.
+formal proceedings* — the agendas, minutes, attendance rolls,
+votes, and decisions that make up the published record of a
+meeting. It provides a common framework that allows
+interoperability between standards bodies, parliaments,
+conferences, corporate boards, technical communities, and any
+other organization that runs formal meetings with published
+records.
 
 This repository holds the *canonical* LutaML UML definition of
 the model. The Ruby gem that implements it lives at
-https://github.com/metanorma/edoxen[metanorma/edoxen] and mirrors
+https://github.com/edoxen/edoxen[edoxen/edoxen] and mirrors
 the LutaML files 1:1 — attribute declarations, enum values, and
 field shapes.
 
@@ -256,7 +258,7 @@ See:
 
 == Ruby implementation
 
-The Ruby gem at https://github.com/metanorma/edoxen[metanorma/edoxen]
+The Ruby gem at https://github.com/edoxen/edoxen[edoxen/edoxen]
 implements this model:
 
 * One Ruby class per LutaML class, attribute declarations mirror the
